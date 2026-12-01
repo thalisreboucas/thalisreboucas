@@ -33,7 +33,7 @@
 
 ## Experiência
 
-- 👨‍💻 **Assistende de Dados III**\
+- 👨‍💻 **Analista de BI**\
 📆 2023 - Atualmente\
 📍 **PWR Gestão** - Fortaleza/CE, Brasil
 
