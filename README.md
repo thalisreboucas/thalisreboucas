@@ -1,66 +1,65 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Thalis%20Rebouças&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cientista%20de%20Dados%20%7C%20Analista%20de%20BI%20%7C%20Dev%20Fullstack&descAlignY=60&descSize=16" />
+  <img src="./assets/banner.png" alt="thr — Thalis Rebouças" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/thalisreboucas">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Transformando+dados+em+decis%C3%B5es;Estat%C3%ADstica+%2B+BI+%2B+Desenvolvimento;Python+%E2%80%A2+R+%E2%80%A2+SQL+%E2%80%A2+Power+BI" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=18&pause=1200&color=FFFFFF&center=true&vCenter=true&width=600&lines=DADOS+%E2%80%A2+ESTAT%C3%8DSTICA+%E2%80%A2+BI;transformando+dados+em+decis%C3%B5es" alt="dados • estatística • bi" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=thalisreboucas&label=visualizações&color=1f6feb&style=flat-square" />
-  <!-- Troque os links abaixo pelos seus perfis -->
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:SEU-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:SEU-EMAIL"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=thalisreboucas&label=VIEWS&color=000000&style=for-the-badge" />
 </p>
 
----
+<br>
 
-### 👨‍💻 Sobre mim
+## sobre
 
-```python
-class Thalis:
-    nome      = "Thalis Rebouças"
-    formacao  = "Estatística @ Universidade Federal do Ceará (2019–2023)"
-    cargo     = "Analista de BI @ PWR Gestão"
-    foco      = ["Ciência de Dados", "Business Intelligence", "Desenvolvimento Fullstack"]
-    local     = "Fortaleza, CE 🇧🇷"
+**Thalis Rebouças** — estatístico pela Universidade Federal do Ceará, analista de BI na **PWR Gestão**.
+Trabalho na interseção entre estatística, engenharia de IA, engenharia de dados e business intelligence.
+
+```
+foco      →  engenharia de ia · ciência de dados · pipelines de dados · bi
+local     →  fortaleza, ce
 ```
 
-- 📊 Hoje construo soluções de **BI e análise de dados** para empresas na **PWR Gestão**
-- 🧮 Base sólida em **estatística**, modelagem e análise exploratória
-- 🌱 Sempre aprendendo algo novo sobre dados e desenvolvimento web
+<br>
 
----
+## stack
 
-### 🛠️ Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,r,mysql,cpp,js,html,css,bootstrap,md&theme=dark" />
+<p>
+  <img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-000000?style=for-the-badge&logo=r&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/POWER_BI-000000?style=for-the-badge&logo=powerbi&logoColor=white" />
+  <img src="https://img.shields.io/badge/EXCEL-000000?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/ENGENHARIA_DE_IA-000000?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/DOCKER-000000?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/PREFECT-000000?style=for-the-badge&logo=prefect&logoColor=white" />
+  <img src="https://img.shields.io/badge/AIRFLOW-000000?style=for-the-badge&logo=apacheairflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/BOOTSTRAP-000000?style=for-the-badge&logo=bootstrap&logoColor=white" />
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-</p>
+<br>
 
----
+## trajetória
 
-### 💼 Trajetória
-
-| Período | Cargo | Onde |
+| período | cargo | onde |
 |:--|:--|:--|
-| 2023 – atual | **Analista de BI** | PWR Gestão |
-| 2022 – set/2023 | Trainee | Liber Consultoria |
-| 2021 – jan/2022 | Presidente | Gauss Jr |
-| 2020 – jun/2021 | Diretor de Projetos | Gauss Jr |
-| 2019 – jun/2020 | Assessor de Projetos | Gauss Jr |
+| 2023 — atual | **analista de bi** | pwr gestão |
+| 2022 — 2023 | trainee | liber consultoria |
+| 2021 — 2022 | presidente | gauss jr |
+| 2020 — 2021 | diretor de projetos | gauss jr |
+| 2019 — 2020 | assessor de projetos | gauss jr |
 
----
+<br>
 
-### 📈 GitHub Stats
+## números
 
 <p align="center">
   <img height="170" src="./profile/stats.svg" />
@@ -68,14 +67,13 @@ class Thalis:
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=thalisreboucas&theme=github-dark-blue&hide_border=true&background=0d1117" />
+  <img src="https://streak-stats.demolab.com?user=thalisreboucas&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888&stroke=333333" />
 </p>
 
 <p align="center">
-  <img src="./profile/snake.svg" alt="Contribuições" />
+  <img src="./profile/snake.svg" alt="contribuições" />
 </p>
 
-<!-- Rodapé -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" />
-</p>
+<br>
+
+<p align="center"><sub>thr · thalis rebouças</sub></p>
