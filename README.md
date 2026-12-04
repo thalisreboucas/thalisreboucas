@@ -63,8 +63,8 @@ class Thalis:
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thalisreboucas&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thalisreboucas&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img height="170" src="./profile/stats.svg" />
+  <img height="170" src="./profile/top-langs.svg" />
 </p>
 
 <p align="center">
@@ -72,11 +72,7 @@ class Thalis:
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=thalisreboucas&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thalisreboucas&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" />
+  <img src="./profile/snake.svg" alt="Contribuições" />
 </p>
 
 <!-- Rodapé -->
