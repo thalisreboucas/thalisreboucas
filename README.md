@@ -17,10 +17,10 @@
 ## sobre
 
 **Thalis Rebouças** — estatístico pela Universidade Federal do Ceará, analista de BI na **PWR Gestão**.
-Trabalho na interseção entre estatística, engenharia de IA, engenharia de dados e business intelligence.
+Trabalho na interseção entre estatística, business intelligence e desenvolvimento.
 
 ```
-foco      →  engenharia de ia · ciência de dados · pipelines de dados · bi
+foco      →  ciência de dados · business intelligence · fullstack
 local     →  fortaleza, ce
 ```
 
@@ -34,10 +34,6 @@ local     →  fortaleza, ce
   <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/POWER_BI-000000?style=for-the-badge&logo=powerbi&logoColor=white" />
   <img src="https://img.shields.io/badge/EXCEL-000000?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/ENGENHARIA_DE_IA-000000?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/DOCKER-000000?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/PREFECT-000000?style=for-the-badge&logo=prefect&logoColor=white" />
-  <img src="https://img.shields.io/badge/AIRFLOW-000000?style=for-the-badge&logo=apacheairflow&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=white" />
