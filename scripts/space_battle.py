@@ -15,16 +15,37 @@ COL_TIME = 0.28          # segundos por coluna
 BACK = 3.0               # tempo de volta da nave + regeneração
 
 
-def fetch(user, token):
-    q = """query($u:String!){user(login:$u){contributionsCollection{
-      contributionCalendar{weeks{contributionDays{contributionLevel}}}}}}"""
+def gql(query, variables, token):
     req = urllib.request.Request(
         "https://api.github.com/graphql",
-        data=json.dumps({"query": q, "variables": {"u": user}}).encode(),
+        data=json.dumps({"query": query, "variables": variables}).encode(),
         headers={"Authorization": f"bearer {token}", "Content-Type": "application/json"})
-    data = json.load(urllib.request.urlopen(req))
-    weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-    return [[LEVEL[d["contributionLevel"]] for d in w["contributionDays"]] for w in weeks]
+    return json.load(urllib.request.urlopen(req))["data"]
+
+
+def fetch(user, token):
+    """Soma todas as contribuições desde a criação da conta, por semana/dia do ano."""
+    import datetime as dt
+    created = gql("query($u:String!){user(login:$u){createdAt}}", {"u": user}, token)["user"]["createdAt"]
+    first, last = int(created[:4]), dt.date.today().year
+    q = """query($u:String!,$f:DateTime!,$t:DateTime!){user(login:$u){
+      contributionsCollection(from:$f,to:$t){contributionCalendar{
+      weeks{contributionDays{contributionCount}}}}}}"""
+    total = [[0] * 7 for _ in range(53)]
+    for y in range(first, last + 1):
+        d = gql(q, {"u": user, "f": f"{y}-01-01T00:00:00Z", "t": f"{y}-12-31T23:59:59Z"}, token)
+        weeks = d["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+        for wi, w in enumerate(weeks[:53]):
+            days = w["contributionDays"]
+            offset = 7 - len(days) if wi == 0 else 0   # 1ª semana pode começar no meio
+            for di, day in enumerate(days):
+                total[wi][di + offset] += day["contributionCount"]
+    vals = sorted(v for w in total for v in w if v)
+    if not vals:
+        return [[0] * 7 for _ in range(53)], (first, last)
+    q1, q2, q3 = (vals[int(len(vals) * k)] for k in (.25, .5, .75))
+    lv = lambda v: 0 if v == 0 else 1 if v <= q1 else 2 if v <= q2 else 3 if v <= q3 else 4
+    return [[lv(v) for v in w] for w in total], (first, last)
 
 
 def demo():
@@ -32,7 +53,7 @@ def demo():
     return [[random.choice([0, 0, 0, 1, 1, 2, 3, 4]) for _ in range(7)] for _ in range(53)]
 
 
-def build(weeks):
+def build(weeks, years=None):
     ncol = len(weeks)
     sweep = COL_TIME * ncol
     T = sweep + BACK
@@ -65,8 +86,9 @@ def build(weeks):
         out.append(f'<circle class="s" cx="{x:.1f}" cy="{y:.1f}" r="{rnd.choice([.5, .7, 1])}" '
                    f'fill="#fff" style="animation-delay:-{rnd.uniform(0, 3):.2f}s"/>')
 
+    label = f"TODAS AS CONTRIBUIÇÕES · {years[0]}–{years[1]}" if years else "CONTRIBUIÇÕES"
     out.append(f'<text x="{LEFT}" y="22" fill="#666" font-family="Montserrat,Segoe UI,Arial,sans-serif" '
-               f'font-size="11" letter-spacing="2">CONTRIBUIÇÕES · ÚLTIMOS 12 MESES</text>')
+               f'font-size="11" letter-spacing="2">{label}</text>')
 
     for c, week in enumerate(weeks):
         x = LEFT + c * STEP
@@ -96,9 +118,9 @@ def build(weeks):
 
 if __name__ == "__main__":
     if sys.argv[1] == "--demo":
-        weeks = demo()
+        weeks, years = demo(), (2019, 2026)
     else:
-        weeks = fetch(sys.argv[1], os.environ["GITHUB_TOKEN"])
+        weeks, years = fetch(sys.argv[1], os.environ["GITHUB_TOKEN"])
     os.makedirs(os.path.dirname(sys.argv[2]) or ".", exist_ok=True)
-    open(sys.argv[2], "w", encoding="utf-8").write(build(weeks))
+    open(sys.argv[2], "w", encoding="utf-8").write(build(weeks, years))
     print("ok", sys.argv[2])

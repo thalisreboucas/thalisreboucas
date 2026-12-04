@@ -74,10 +74,6 @@ local     →  fortaleza, ce
   <img src="./profile/space.svg" alt="batalha espacial nas contribuições" />
 </p>
 
-<p align="center">
-  <img src="./profile/snake.svg" alt="contribuições" />
-</p>
-
 <br>
 
 <p align="center"><sub>thr · thalis rebouças</sub></p>
