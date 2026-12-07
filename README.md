@@ -47,18 +47,6 @@ local     →  fortaleza, ce
 
 <br>
 
-## trajetória
-
-| período | cargo | onde |
-|:--|:--|:--|
-| 2023 — atual | **analista de bi** | pwr gestão |
-| 2022 — 2023 | trainee | liber consultoria |
-| 2021 — 2022 | presidente | gauss jr |
-| 2020 — 2021 | diretor de projetos | gauss jr |
-| 2019 — 2020 | assessor de projetos | gauss jr |
-
-<br>
-
 ## números
 
 <p align="center">
