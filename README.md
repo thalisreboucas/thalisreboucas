@@ -87,9 +87,6 @@ local     →  fortaleza, ce
 
 ## números
 
-<p align="center">
-  <img height="170" src="./profile/top-langs.svg" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=thalisreboucas&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888&stroke=333333" />
